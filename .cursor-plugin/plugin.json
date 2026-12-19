@@ -1,0 +1,11 @@
+{
+  "name": "mydrop",
+  "version": "1.0.0",
+  "description": "Social media management with Mydrop: schedule posts to 14 networks, plan the content calendar, run client approvals, answer comments and messages, and read analytics.",
+  "author": { "name": "Mydrop", "email": "contact@mydropai.com" },
+  "homepage": "https://mydropai.com/features/social-media-mcp/",
+  "repository": "https://github.com/Mydrop-AI/mydrop-cursor-plugin",
+  "license": "MIT",
+  "keywords": ["social media management", "social media scheduler", "social media analytics", "content calendar", "client approvals", "social inbox", "instagram", "linkedin", "tiktok", "mcp"],
+  "logo": "assets/logo.png"
+}
